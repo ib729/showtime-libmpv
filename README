@@ -2,7 +2,7 @@ showtime-libmpv is an unofficial fork of GNOME Showtime.
 It keeps Showtime's GTK4 and Libadwaita interface and replaces GStreamer with libmpv.
 The original authors, credits, history and GPL-3.0-or-later license are retained.
 
-Version 50.1.1-libmpv
+Version 50.1.2-libmpv
 
 Install
 

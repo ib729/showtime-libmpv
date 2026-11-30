@@ -37,6 +37,11 @@
 		</screenshot>
 	</screenshots>
 	<releases>
+		<release version="50.1.2-libmpv" type="development" date="2026-11-30">
+			<description>
+				<p>Restores Wayland video playback with the updated Flatpak graphics runtime.</p>
+			</description>
+		</release>
 		<release version="50.1.1-libmpv" type="development" date="2026-11-24">
 			<description>
 				<p>The unofficial fork switches playback to libmpv and ships under its own application identifier.</p>
